@@ -1,0 +1,45 @@
+    Finished `release` profile [optimized] target(s) in 0.14s
+PASS tile reuse, scroll, hit testing, HDR, snapping and fixed layers
+Vulkan / llvmpipe (LLVM 19.1.7, 256 bits) / Cpu / Mesa 25.0.7-2+deb13u1 (LLVM 19.1.7)
+compositor: no suitable Vulkan/DX12 adapter. llvmpipe (LLVM 19.1.7, 256 bits) (Cpu) rejected by hardware-only mode
+compositor: no suitable Vulkan/DX12 adapter. SwiftShader Device (Subzero) (Cpu) rejected by hardware-only mode
+1184 x 768 | 10 draws | Vulkan / llvmpipe (LLVM 19.1.7, 256 bits) / Cpu / Mesa 25.0.7-2+deb13u1 (LLVM 19.1.7) | peak 1.000
+1184 x 768 | 11 draws | Vulkan / llvmpipe (LLVM 19.1.7, 256 bits) / Cpu / Mesa 25.0.7-2+deb13u1 (LLVM 19.1.7) | peak 1.000
+800 x 520 | 3 draws | Vulkan / llvmpipe (LLVM 19.1.7, 256 bits) / Cpu / Mesa 25.0.7-2+deb13u1 (LLVM 19.1.7) | peak 4.977
+[STREAM]
+codec_name=png
+width=800
+height=520
+pix_fmt=rgba64be
+color_range=pc
+color_space=gbr
+color_transfer=smpte2084
+color_primaries=bt2020
+duration=N/A
+nb_frames=N/A
+[/STREAM]
+[STREAM]
+codec_name=exr
+width=800
+height=520
+pix_fmt=gbrapf32le
+color_range=unknown
+color_space=unknown
+color_transfer=linear
+color_primaries=unknown
+duration=N/A
+nb_frames=N/A
+[/STREAM]
+[STREAM]
+codec_name=gif
+width=592
+height=384
+pix_fmt=bgra
+color_range=unknown
+color_space=unknown
+color_transfer=unknown
+color_primaries=unknown
+duration=8.520000
+nb_frames=118
+[/STREAM]
+compositor.exe: OK

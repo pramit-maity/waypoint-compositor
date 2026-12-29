@@ -1,0 +1,21 @@
+    Finished `release` profile [optimized] target(s) in 10.31s
+SS=1
+scale 0.937 574
+chromium CPU 39 / 40, GPU 39 / 40
+SS=1
+firefox CPU 40 / 40, GPU 40 / 40
+SS=1
+webkit CPU 40 / 40, GPU 40 / 40
+SS=2
+chromium CPU 40 / 40, GPU 40 / 40
+SS=2
+firefox CPU 40 / 40, GPU 40 / 40
+SS=2
+webkit CPU 40 / 40, GPU 40 / 40
+SS=3
+chromium CPU 40 / 40, GPU 40 / 40
+SS=3
+scale 0.808 575
+firefox CPU 39 / 40, GPU 39 / 40
+SS=3
+webkit CPU 40 / 40, GPU 40 / 40

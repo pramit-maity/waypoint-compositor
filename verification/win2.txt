@@ -1,0 +1,8 @@
+   Compiling same-file v1.0.6
+   Compiling browser-compositor v0.1.1
+    Finished `release` profile [optimized] target(s) in 10.74s
+compositor.exe: PE32+ executable for MS Windows 5.02 (console), x86-64 (stripped to external PDB), 9 sections
+compositor.exe: OK
+    Checking same-file v1.0.6
+    Checking browser-compositor v0.1.1
+    Finished `release` profile [optimized] target(s) in 1.98s

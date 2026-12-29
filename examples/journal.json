@@ -1,0 +1,221 @@
+{
+  "width": 1184,
+  "height": 768,
+  "background": "#f9f7f0",
+  "root": {
+    "content": [
+      1184,
+      1750
+    ],
+    "bars": true
+  },
+  "layers": [
+    {
+      "id": "masthead",
+      "position": "fixed",
+      "rect": [
+        0,
+        0,
+        1184,
+        102
+      ],
+      "z": 20,
+      "image": "page",
+      "crop": [
+        0,
+        0,
+        1184,
+        102
+      ]
+    },
+    {
+      "id": "hero",
+      "rect": [
+        44,
+        102,
+        1096,
+        520
+      ],
+      "image": "page",
+      "crop": [
+        44,
+        102,
+        1096,
+        520
+      ]
+    },
+    {
+      "id": "journal",
+      "rect": [
+        44,
+        653,
+        1096,
+        95
+      ],
+      "image": "page",
+      "crop": [
+        44,
+        653,
+        1096,
+        95
+      ]
+    },
+    {
+      "id": "stories",
+      "rect": [
+        44,
+        758,
+        1096,
+        308
+      ],
+      "scroll": {
+        "content": [
+          1844,
+          308
+        ],
+        "overscroll": [
+          "contain",
+          "auto"
+        ],
+        "snap_x": [
+          0,
+          374,
+          748
+        ],
+        "bars": true
+      },
+      "children": [
+        {
+          "id": "story-1",
+          "rect": [
+            0,
+            0,
+            348,
+            304
+          ],
+          "image": "cards",
+          "crop": [
+            0,
+            0,
+            348,
+            304
+          ]
+        },
+        {
+          "id": "story-2",
+          "rect": [
+            374,
+            0,
+            348,
+            304
+          ],
+          "image": "cards",
+          "crop": [
+            0,
+            304,
+            348,
+            304
+          ]
+        },
+        {
+          "id": "story-3",
+          "rect": [
+            748,
+            0,
+            348,
+            304
+          ],
+          "image": "cards",
+          "crop": [
+            0,
+            608,
+            348,
+            304
+          ]
+        },
+        {
+          "id": "story-4",
+          "rect": [
+            1122,
+            0,
+            348,
+            304
+          ],
+          "image": "cards",
+          "crop": [
+            0,
+            912,
+            348,
+            304
+          ]
+        },
+        {
+          "id": "story-5",
+          "rect": [
+            1496,
+            0,
+            348,
+            304
+          ],
+          "image": "cards",
+          "crop": [
+            0,
+            1216,
+            348,
+            304
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guide",
+      "rect": [
+        44,
+        1110,
+        1096,
+        450
+      ],
+      "image": "panel",
+      "children": [
+        {
+          "id": "routes",
+          "rect": [
+            495,
+            43,
+            566,
+            364
+          ],
+          "scroll": {
+            "content": [
+              566,
+              744
+            ],
+            "bars": true
+          },
+          "children": [
+            {
+              "id": "route-items",
+              "rect": [
+                0,
+                0,
+                544,
+                752
+              ],
+              "image": "routes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "rect": [
+        44,
+        1616,
+        1096,
+        120
+      ],
+      "image": "footer"
+    }
+  ]
+}

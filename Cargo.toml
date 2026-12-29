@@ -1,0 +1,38 @@
+[package]
+name = "browser-compositor"
+version = "0.5.0"
+edition = "2024"
+rust-version = "1.90"
+publish = false
+description = "Standalone tiled compositor, async scrolling and zoom"
+
+[[bin]]
+name = "compositor"
+path = "src/main.rs"
+
+[dependencies]
+glam = "0.30"
+half = "2"
+exr = { version = "1.74", default-features = false }
+bytemuck = {version="1",features=["derive"]}
+pollster = "0.4"
+naga = { version = "26", default-features = false }
+wgpu = { version="26", default-features = false, features=["std","dx12","vulkan","naga-ir"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+png = "0.17"
+same-file = "1.0.6"
+
+[profile.release]
+strip = true
+codegen-units = 16
+opt-level = 2
+[profile.dev]
+debug = 0
+
+[target.'cfg(windows)'.dependencies]
+winit = { version="0.30", default-features=false, features=["rwh_06"] }
+
+[dev-dependencies]
+gif = "0.14.2"
+color_quant = "1.1"
