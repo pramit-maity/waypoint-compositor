@@ -18,7 +18,7 @@ To check the GPU first, click the folder address bar, type `powershell`, press E
 .\compositor.exe --demo --backend hardware --window
 ```
 
-A hardware test pass must name a discrete or integrated graphics adapter. It checks pixel output above SDR white and texture reuse across a scroll. It rejects CPU, virtual and unknown device types. A discrete adapter is preferred. The Windows build and physical GPU still need an on-device run.
+A hardware test pass must name a discrete or integrated graphics adapter. It checks pixel output above SDR white and texture reuse across a scroll. It rejects CPU, virtual and unknown device types. A discrete adapter is preferred.
 
 ### Try these interactions
 
