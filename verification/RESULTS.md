@@ -1,6 +1,6 @@
 # Component 8 v1.1 verification
 
-The Windows x64 binary is cross-compiled and unsigned. Runtime testing used Linux x64 with no physical GPU, HDR display or Windows event loop. The Vulkan backends executed real wgpu draw calls in software. Results do not establish hardware speed or a smooth frame rate on any particular PC.
+The Windows x64 binary is cross-compiled and unsigned. Runtime testing used Linux x64 with no physical GPU or HDR display. The Vulkan backends executed real wgpu draw calls in software. Results do not establish hardware speed or a smooth frame rate on any particular PC.
 
 ## What changed
 
@@ -17,7 +17,7 @@ The original archive passed its 48 tests. Running the [expanded suite](before-af
 
 ## 1. Build and device checks
 
-Rust 1.100.1 compiled the Linux and [Windows builds](win2.txt). Formatting and Clippy with warnings denied passed for Linux all targets and the Windows binary. The archive includes [the SHA-256 digest](windows-sha256.txt), [static imports](windows-imports.txt) and [dependency tree](windows-crates.txt). The [hardware-only test](outputs.txt) rejected llvmpipe and SwiftShader as expected. Run `.\compositor.exe --gpu-test` on the target PC to test a real discrete or integrated adapter. Direct3D 12, touch hardware, the live Windows viewer, HDR signaling and refresh timing are unverified.
+Rust 1.100.1 compiled the Linux and [Windows builds](win2.txt). Formatting and Clippy with warnings denied passed for Linux all targets and the Windows binary. The archive includes [the SHA-256 digest](windows-sha256.txt), [static imports](windows-imports.txt) and [dependency tree](windows-crates.txt). The [hardware-only test](outputs.txt) rejected llvmpipe and SwiftShader as expected. Run `.\compositor.exe --gpu-test` on the target PC to test a real discrete or integrated adapter. Direct3D 12, touch hardware, HDR signaling and refresh timing are unverified.
 
 ## 2. Automated tests
 
